@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AkumkaShop - Лучший магазин в СНГ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f8f9fa;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #6e48aa 0%, #9d50bb 100%);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .product-card {
+            transition: all 0.3s ease;
+        }
+        
+        .holpen-face {
+            background-image: url('https://i.imgur.com/JQ9pRoD.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 rounded-full bg-purple-600 flex items-center justify-center">
+                    <span class="text-white font-bold text-xl">A</span>
+                </div>
+                <h1 class="text-xl font-bold text-gray-800">AkumkaShop</h1>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8">
+                <a href="#" class="text-purple-600 font-medium">Главная</a>
+                <a href="#" class="text-gray-600 hover:text-purple-600">Каталог</a>
+                <a href="#" class="text-gray-600 hover:text-purple-600">О нас</a>
+                <a href="#" class="text-gray-600 hover:text-purple-600">Контакты</a>
+            </nav>
+            
+            <div class="flex items-center space-x-4">
+                <button class="p-2 text-gray-600 hover:text-purple-600">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="p-2 text-gray-600 hover:text-purple-600">
+                    <i class="fas fa-user"></i>
+                </button>
+                <button class="p-2 text-gray-600 hover:text-purple-600 relative">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="absolute -top-1 -right-1 bg-purple-600 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">0</span>
+                </button>
+                <button class="md:hidden p-2 text-gray-600">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-16 md:py-24">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">AkumkaShop</h2>
+                <p class="text-xl md:text-2xl mb-6">Лучший магазин в СНГ</p>
+                <p class="text-lg mb-8">Эксклюзивные футболки с лицом Холпена - твой стиль, твоя индивидуальность!</p>
+                <button class="bg-white text-purple-600 px-6 py-3 rounded-full font-bold hover:bg-gray-100 transition duration-300">
+                    В каталог
+                </button>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="w-64 h-64 md:w-80 md:h-80 bg-white rounded-lg shadow-xl holpen-face"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Популярные товары</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md">
+                    <div class="h-64 bg-gray-100 holpen-face"></div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-xl mb-2">Футболка "Холпен Classic"</h3>
+                        <p class="text-gray-600 mb-4">Черная футболка с белым принтом лица Холпена</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">1,499  ₽</span>
+                            <button class="bg-purple-600 text-white px-4 py-2 rounded hover:bg-purple-700 transition">
+                                В корзину
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md">
+                    <div class="h-64 bg-gray-100 holpen-face"></div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-xl mb-2">Футболка "Холпен White"</h3>
+                        <p class="text-gray-600 mb-4">Белая футболка с черным принтом лица Холпена</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">1,599 ₽</span>
+                            <button class="bg-purple-600 text-white px-4 py-2 rounded hover:bg-purple-700 transition">
+                                В корзину
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md">
+                    <div class="h-64 bg-gray-100 holpen-face"></div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-xl mb-2">Футболка "Холпен Gold"</h3>
+                        <p class="text-gray-600 mb-4">Черная футболка с золотым принтом лица Холпена</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">1,799  ₽</span>
+                            <button class="bg-purple-600 text-white px-4 py-2 rounded hover:bg-purple-700 transition">
+                                В корзину
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md">
+                    <div class="h-64 bg-gray-100 holpen-face"></div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-xl mb-2">Футболка "Холпен Meme"</h3>
+                        <p class="text-gray-600 mb-4">Футболка с мемным вариантом лица Холпена</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">1,699  ₽</span>
+                            <button class="bg-purple-600 text-white px-4 py-2 rounded hover:bg-purple-700 transition">
+                                В корзину
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="border-2 border-purple-600 text-purple-600 px-6 py-3 rounded-full font-bold hover:bg-purple-50 transition duration-300">
+                    Показать все товары
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-truck text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Быстрая доставка</h3>
+                    <p class="text-gray-600">Доставка по всему СНГ за 3-7 дней</p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-tshirt text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Качественные материалы</h3>
+                    <p class="text-gray-600">100% хлопок, принт не выцветает</p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-headset text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Поддержка 24/7</h3>
+                    <p class="text-gray-600">Всегда готовы ответить на ваши вопросы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Отзывы покупателей</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-purple-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Иван Петров</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Футболка пришла быстро, качество на высоте! Холпен смотрит на меня каждый день и дает силы)"</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-purple-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Анна Смирнова</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Заказала мужу на день рождения - в восторге! Теперь хочет всю коллекцию. Спасибо AkumkaShop!"</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-purple-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Дмитрий Иванов</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Лучший мерч по адекватной цене. Носил уже 2 месяца - не линяет, не растянулась. Буду заказывать еще!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-12 bg-purple-600 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">Подпишитесь на рассылку</h2>
+            <p class="text-xl mb-8">Узнавайте первыми о новых коллекциях и специальных предложениях!</p>
+            
+            <div class="max-w-md mx-auto flex">
+                <input type="email" placeholder="Ваш email" class="flex-grow px-4 py-3 rounded-l focus:outline-none text-gray-800">
+                <button class="bg-purple-800 px-6 py-3 rounded-r font-bold hover:bg-purple-900 transition">
+                    Подписаться
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">AkumkaShop</h3>
+                    <p class="text-gray-400">Лучший магазин в СНГ по продаже футболок с лицом Холпена.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Меню</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Главная</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Каталог</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">О нас</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Помощь</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Доставка и оплата</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Возврат и обмен</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Размеры</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Контакты</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-2 text-gray-400"></i>
+                            <span class="text-gray-400">+7 (XXX) XXX-XX-XX</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2 text-gray-400"></i>
+                            <span class="text-gray-400">info@akumkashop.ru</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2 text-gray-400"></i>
+                            <span class="text-gray-400">СНГ</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2023 AkumkaShop. Все права защищены.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white">
+                        <i class="fab fa-vk"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple cart functionality
+        document.querySelectorAll('button:contains("В корзину")').forEach(button => {
+            button.addEventListener('click', function() {
+                const cartCount = document.querySelector('.fa-shopping-cart').nextElementSibling;
+                let count = parseInt(cartCount.textContent);
+                cartCount.textContent = count + 1;
+                
+                // Animation
+                cartCount.classList.add('animate-bounce');
+                setTimeout(() => {
+                    cartCount.classList.remove('animate-bounce');
+                }, 1000);
+                
+                // Show notification
+                const notification = document.createElement('div');
+                notification.className = 'fixed bottom-4 right-4 bg-green-500 text-white px-4 py-2 rounded shadow-lg';
+                notification.textContent = 'Товар добавлен в корзину!';
+                document.body.appendChild(notification);
+                
+                setTimeout(() => {
+                    notification.remove();
+                }, 3000);
+            });
+        });
+    </script>
+</body>
+</html>
